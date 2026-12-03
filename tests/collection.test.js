@@ -53,7 +53,7 @@ test("the F1 Display Truck entry is a reserved set on the curated wishlist as a 
   assert.equal(set.wishlistGift, "suggestion");
   assert.equal(selectSets(data.sets, { status: "reserved", query: "60493" })[0], set);
   assert.equal(selectSets(data.sets, { status: "wishlist", query: "60493" }).length, 1);
-  assert.equal(data.updatedAt, "2026-11-29");
+  assert.equal(data.updatedAt, "2026-12-03");
 });
 
 test("each set has a real, local product image", async () => {
