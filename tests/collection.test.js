@@ -37,7 +37,7 @@ test("collection is valid and source entries are deduplicated by set number", ()
   assert.equal(data.sets.find(set => set.id === "60490").status, "reserved");
   assert.equal(data.sets.find(set => set.id === "60490").notes, "Gramma/Grampa bought this for Christmas 2026.");
   assert.equal(data.sets.find(set => set.id === "60494").status, "ideas");
-  assert.equal(data.sets.find(set => set.id === "60494").notes, "Baba/Mama might give this to E for Christmas 2026. Not reserved or confirmed.");
+  assert.equal(data.sets.find(set => set.id === "60494").notes, "Baba/Mama plan to give this to E for Christmas 2026.");
   assert.equal(data.sets.find(set => set.id === "60494").price, 129.99);
   assert.equal(data.sets.find(set => set.id === "60498").price, 19.99);
   assert.equal(data.sets.find(set => set.id === "60490").price, 27.99);
@@ -53,7 +53,7 @@ test("the F1 Display Truck entry is an owned set E received from Santa at presch
   assert.equal(set.wishlistGift, undefined);
   assert.equal(selectSets(data.sets, { status: "owned", query: "60493" })[0], set);
   assert.equal(selectSets(data.sets, { status: "wishlist", query: "60493" }).length, 0);
-  assert.equal(data.updatedAt, "2026-12-05");
+  assert.equal(data.updatedAt, "2026-12-06");
 });
 
 test("each set has a real, local product image", async () => {
