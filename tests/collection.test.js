@@ -53,7 +53,7 @@ test("the F1 Display Truck entry is an owned set E received from Santa at presch
   assert.equal(set.wishlistGift, undefined);
   assert.equal(selectSets(data.sets, { status: "owned", query: "60493" })[0], set);
   assert.equal(selectSets(data.sets, { status: "wishlist", query: "60493" }).length, 0);
-  assert.equal(data.updatedAt, "2026-12-06");
+  assert.equal(data.updatedAt, "2026-12-07");
 });
 
 test("each set has a real, local product image", async () => {
